@@ -29,3 +29,10 @@ Taranatha Tarkavachaspati's encyclopedic Sanskrit lexicon in 6 comprehensive vol
 
 ### 7. Vakyapadiya (वाक्यपदीयम्)
 Bhartrihari's landmark treatise on the philosophy of Sanskrit grammar and language (*Sphota* theory, Brahmakanda, and subsequent Kandas).
+
+### 8. Additional Lexicons, Dhatupathas & Etymological Treatises
+- **Apte's Sanskrit-Hindi Dictionary** (*Apte_Sanskrit_Hindi_Kosh_text.pdf*): Vaman Shivaram Apte's standard practical dictionary.
+- **Brihad Dhatu Kusumakara** (*Brihad Dhatu Kusumakara_text.pdf*): Comprehensive treatise on Sanskrit verbal roots (dhatus) and conjugations.
+- **Shabda Kalpadruma** (*Shabda Kalpadruma Complete.pdf*): Raja Radhakanta Deb's encyclopedic Sanskrit dictionary.
+- **Yaska's Nirukta with Durga's Commentary** (*Yaskas Nirukta with Durgas Commentary 1942 No. 85 - Bombay Sanskrit and Prakrit Series.pdf*): Classical Vedanga text on etymology and lexicography.
+- **Bhavartha Dipika** (*Bhavartha Dipika - Cantos 1 to 9 & 10 to 12*): Shridhara Svami's classic commentary on the Srimad Bhagavatam.
